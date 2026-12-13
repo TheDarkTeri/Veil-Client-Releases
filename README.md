@@ -48,7 +48,8 @@ A Veil jar from anywhere else may be modified and could steal your account.
   Veil, your Veil friends and messages, and the other Veil players on the server you're on.
 - **Wardrobe** (in the Esc menu and on the main menu, or a key you set in Controls) changes your skin and cape
   without leaving the game: your saved skins, skin pictures you add, skins copied from other players by name, your
-  Minecraft capes and the Veil cape. Others see a new skin after you rejoin the server.
+  Minecraft capes and the Veil cape. Others see a new skin after you rejoin the server. With the Veil launcher, the
+  launcher's Wardrobe and every profile share the same saved skins.
 
 ## Features
 
