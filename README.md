@@ -13,7 +13,7 @@ The [Veil Client launcher](https://github.com/TheDarkTeri/Veil-Client-Launcher-R
 1.8.9, Forge and Veil for you and keeps Veil updated: install it, sign in with Microsoft and press **Play**. Needs
 Windows 10 or 11, 64-bit.
 
-**[Download the launcher](https://github.com/TheDarkTeri/Veil-Client-Launcher-Releases/releases/latest)**
+**[Download the launcher at veilclient.pages.dev](https://veilclient.pages.dev)**
 
 ## Installing the mod yourself
 
@@ -34,7 +34,8 @@ once will stop the game from starting. Your settings are kept.
 
 ### Only download Veil from here
 
-The only official downloads are on this page's [Releases](https://github.com/TheDarkTeri/Veil-Client-Releases/releases).
+The only official downloads are on [veilclient.pages.dev](https://veilclient.pages.dev) and this page's
+[Releases](https://github.com/TheDarkTeri/Veil-Client-Releases/releases).
 A Veil jar from anywhere else may be modified and could steal your account.
 
 ## Using it
