@@ -46,6 +46,9 @@ A Veil jar from anywhere else may be modified and could steal your account.
 - **Profiles** keep separate setups, for example one for Bedwars and one for Skywars.
 - **Social** (in the Esc menu and on the main menu, or a key you set in Controls) has public chat for everyone on
   Veil, your Veil friends and messages, and the other Veil players on the server you're on.
+- **Wardrobe** (in the Esc menu and on the main menu, or a key you set in Controls) changes your skin and cape
+  without leaving the game: your saved skins, skin pictures you add, skins copied from other players by name, your
+  Minecraft capes and the Veil cape. Others see a new skin after you rejoin the server.
 
 ## Features
 
@@ -56,8 +59,8 @@ A Veil jar from anywhere else may be modified and could steal your account.
   Hypixel Stats (Bedwars and Skywars stats in the tab list, see below), Screenshot Helper
 - **Player:** Toggle Sprint, Toggle Sneak, Raw Input (reads your mouse directly for smoother aim), Nick Hider,
   Own Nametag (F5), Cape (other Veil players see it too), Veil Badges (a Veil icon next to other Veil players'
-  names), Friends (status, messages, invites and public chat; see below), Requeue key, Quick Play menu (Hypixel),
-  Discord Presence (Windows)
+  names), Friends (status, messages, invites and public chat; see below), Wardrobe (change your skin and cape in
+  game), Requeue key, Quick Play menu (Hypixel), Discord Presence (Windows)
 - **Chat:** Chat Heads (the sender's face in front of their messages), Name Mentions, Timestamps, Compact Chat,
   Chat Tweaks, Chat Tabs (All, Party, Guild, PMs), Auto GG
 - **World:** Fullbright, Time Changer, Weather Changer, Waypoints
@@ -106,6 +109,9 @@ chat (from 1.9.0), and Veil badges (from 1.10.0). They run on the Veil server, w
   and in your tab list use Veil, by their Minecraft UUIDs.
 - **Signing in:** the mod and the launcher prove who you are with the key Minecraft itself uses for signed chat
   and your public Mojang profile. Your Minecraft login, password and session token never go to Veil.
+- **Wardrobe:** skins and capes are changed through Mojang's own service with your Minecraft login, the same way
+  the official launcher does it. Nothing about it goes to the Veil server, and your saved skins stay on your PC in
+  `config/veil_client/wardrobe`.
 - **What the Veil server stores:** your Minecraft UUID and name, when you first signed in and when you last used
   Veil, your cape settings, whether you show your badge, your friends and friend requests, the players you
   blocked, messages from the last 30 days, public chat from the last 7 days, reports, and mutes while they last.
