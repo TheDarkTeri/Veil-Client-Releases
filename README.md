@@ -61,7 +61,7 @@ A Veil jar from anywhere else may be modified and could steal your account.
 - **Player:** Toggle Sprint, Toggle Sneak, Raw Input (reads your mouse directly for smoother aim), Nick Hider,
   Own Nametag (F5), Cape (other Veil players see it too), Veil Badges (a Veil icon next to other Veil players'
   names), Friends (status, messages, invites and public chat; see below), Wardrobe (change your skin and cape in
-  game), Requeue key, Quick Play menu (Hypixel), Discord Presence (Windows)
+  game), Requeue key, Quick Play menu (Hypixel), Discord Presence (Windows, on by default)
 - **Chat:** Chat Heads (the sender's face in front of their messages), Name Mentions, Timestamps, Compact Chat,
   Chat Tweaks, Chat Tabs (All, Party, Guild, PMs), Auto GG
 - **World:** Fullbright, Time Changer, Weather Changer, Waypoints
