@@ -32,6 +32,15 @@ Minecraft 1.8.9 runs on **Java 8**. OptiFine (1.8.9 HD U M5) works alongside Vei
 Delete the old `veil_client-<old version>.jar` from your `mods` folder, then add the new one. Two Veil jars at
 once will stop the game from starting. Your settings are kept.
 
+### Fabric 1.21.11 and 26.4
+
+Veil also runs on **Fabric 1.21.11** and **Fabric 26.4**, with the same mod menu, HUD editor and modules, plus
+Crystal PvP modules: Totem Pops, Totem Counter, Crystal PvP Items, Cooldowns, Target HUD, Totem Tweaks, Low Fire and
+Hand View. The launcher sets them up for you on Fabric profiles. With your own launcher, download
+`veil_client_fabric-<version>+<minecraft>.jar` for your Minecraft version from
+[Releases](https://github.com/TheDarkTeri/Veil-Client-Releases/releases) and put it in `mods` together with
+[Fabric API](https://modrinth.com/mod/fabric-api).
+
 ### Only download Veil from here
 
 The only official downloads are on [veilclient.pages.dev](https://veilclient.pages.dev) and this page's
